@@ -27,6 +27,8 @@ test('يبقى رابط الصوت نفسه ويُخدم من المصدر ال�
     assert.deepEqual(route.transforms.map(t => [t.type, t.op, t.target.key]), [
       ['request.headers', 'delete', 'authorization'],
       ['request.headers', 'delete', 'cookie'],
+      ['request.headers', 'delete', 'x-device-id'],
+      ['request.headers', 'delete', 'x-install-proof'],
     ]);
   }
 });

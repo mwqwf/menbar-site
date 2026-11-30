@@ -70,6 +70,20 @@
           "target": {
             "key": "cookie"
           }
+        },
+        {
+          "type": "request.headers",
+          "op": "delete",
+          "target": {
+            "key": "x-device-id"
+          }
+        },
+        {
+          "type": "request.headers",
+          "op": "delete",
+          "target": {
+            "key": "x-install-proof"
+          }
         }
       ]
     },
@@ -85,6 +99,13 @@
     {
       "src": "^/v1/(.*)$",
       "dest": "/api/proxy.js"
+    },
+    {
+      "src": "^/media/(.*)$",
+      "status": 404,
+      "headers": {
+        "Cache-Control": "private, no-store"
+      }
     },
     {
       "src": "^/sitemap\\.xml$",
