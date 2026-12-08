@@ -143,6 +143,10 @@
       "dest": "/admin-delete.html"
     },
     {
+      "src": "^/delete-data/?$",
+      "dest": "/delete-data.html"
+    },
+    {
       "src": "^/quran/?$",
       "dest": "/api/quran.js"
     },
